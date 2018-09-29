@@ -13,5 +13,12 @@ Es por ello que el presente proyecto tiene como propósito implementar una Plata
 
 Para conocer los datos, analizar las tendencias y fijar líneas de actuación, proponemos implementar un Dashboard de negocios porque de esta manera permitirá dibujar una estrategia de marketing digital en la empresa. Además de compartir, agrupar y centralizar los datos clave de la organización.
 
+### 1.3 Antecedentes de Investigación
 
+A continuación se muestra una tabla de los Papers que nos sirven como base para el desarrollo de nuestro proyecto de investigación:
+
+|  N° | Título del Paper | Link | Resumido por: |
+|:---:| --- | :---: | :---: |
+| 01  | Análisis predictivo: técnicas y modelos utilizados y aplicaciones del mismo - herramientas Open Source que permiten su uso | [Resumen-Paper-01](https://github.com/joslusabe/proyecto-m2/wiki/Papers-(Resumen)#resumen-paper-01) | Jose Luis Sagua Benites |
+| 02  | THE APPLICATION OF PREDICTIVE ANALYTICS: BENEFITS, CHALLENGES AND HOW IT CAN BE IMPROVED | [Resumen-Paper-02](https://github.com/joslusabe/proyecto-m2/wiki/Papers-(Resumen)#resumen-paper-02) | Jose Luis Sagua Benites |
 
