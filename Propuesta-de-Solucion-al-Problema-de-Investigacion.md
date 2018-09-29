@@ -1,1 +1,0 @@
-Para conocer los datos, analizar las tendencias y fijar líneas de actuación, proponemos implementar un Dashboard de negocios  porque de esta manera permitirá dibujar una estrategia de marketing digital en la empresa.
