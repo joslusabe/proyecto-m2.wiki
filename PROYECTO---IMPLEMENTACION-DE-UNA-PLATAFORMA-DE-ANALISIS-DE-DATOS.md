@@ -42,3 +42,52 @@ Con el fin de proporcionar una base para supervisar y controlar el desarrollo de
 |Titulo|Link|
 |:---:|:---:|
 |Cronograma de Actividades|[Enlace de Descarga](https://www.dropbox.com/s/l4faifcx3y91mx8/CRONOGRAMA%20DE%20ACTIVIDADES.mpp?dl=0)|
+
+***
+
+# III. Plataforma
+
+**Microsoft Azure**
+
+Microsoft Azure es una plataforma informática en la nube de nivel empresarial abierta y flexible, diseñada para crear, desarrollar y administrar aplicaciones, software y servicios a través de una red global de centros de datos administrados por Microsoft. Proporciona una gama de servicios en la nube, incluidos los de computación, analítica, almacenamiento y redes. Los usuarios pueden elegir entre estos servicios para desarrollar y escalar nuevas aplicaciones, o ejecutar aplicaciones existentes, en la nube pública.
+
+Al igual que con otras plataformas de nube pública, algunas organizaciones utilizan Azure para el respaldo de datos y la recuperación de desastres. Además, algunas organizaciones utilizan Azure como una alternativa a su propio centro de datos.
+
+Azure tiene un amplio abanico de herramientas y servicios como lo son; Servicios para Móviles, Almacenamiento, Herramientas de Seguridad, Flujos de Trabajo, Servicios Multimedia y Retransmisión, Redes Híbridas y Redes Privadas, Business Intelligence y Creación de Máquinas Virtuales, optando por este último para el avance y desarrollo de nuestro Proyecto de Investigación.
+
+### 3.1 Configuración de la Plataforma AZURE
+
+Como primer requisito, es recomendable registrarse con el correo que nos ofrece nuestra Universidad, para obtener beneficios de Estudiantes Universitarios dentro de esta Plataforma.
+
+En la barra lateral izquierda, nos dirigimos a la opción de "Máquinas Virtuales" y seleccionamos "Agregar":
+ 
+![Imgur](https://i.imgur.com/9JQxHTN.png)
+
+Nos mostrará una Interfaz para la Creación de una Máquina Virtual.  Para nuestro Proyecto de Investigación empleamos la siguiente configuración que se muestra en cada paso:
+
+* **Datos Básicos**
+
+![Imgur](https://i.imgur.com/tO3A3Vt.png)
+
+![Imgur](https://i.imgur.com/50qMCX1.png)
+
+![Imgur](https://i.imgur.com/RKXg30q.png)
+
+* **Discos**
+
+![Imgur](https://i.imgur.com/tftnSkz.png)
+
+* **Redes**
+
+![Imgur](https://i.imgur.com/nWf7iTe.png)
+
+* **Administración**
+
+![Imgur](https://i.imgur.com/vzkQrVB.png)
+
+* **Creación y Revisión de la Maquina Virtual**
+
+![Imgur](https://i.imgur.com/CB1LUgV.png)
+
+
+
