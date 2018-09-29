@@ -1,3 +1,4 @@
+![Analisis-Datos](https://i.imgur.com/1n6zLTT.jpg)
 
 # I. Definición del Problema de Investigación
 
