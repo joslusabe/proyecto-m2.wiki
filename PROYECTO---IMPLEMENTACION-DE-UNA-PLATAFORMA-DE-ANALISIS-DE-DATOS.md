@@ -23,3 +23,22 @@ A continuación se muestra una tabla de los Papers que nos sirven como base para
 | 01  | Análisis predictivo: técnicas y modelos utilizados y aplicaciones del mismo - herramientas Open Source que permiten su uso | [Resumen-Paper-01](https://github.com/joslusabe/proyecto-m2/wiki/Papers-(Resumen)#resumen-paper-01) | Jose Luis Sagua Benites |
 | 02  | THE APPLICATION OF PREDICTIVE ANALYTICS: BENEFITS, CHALLENGES AND HOW IT CAN BE IMPROVED | [Resumen-Paper-02](https://github.com/joslusabe/proyecto-m2/wiki/Papers-(Resumen)#resumen-paper-02) | Jose Luis Sagua Benites |
 
+***
+
+# II. Entendimiento del Negocio
+
+### 2.1 Elaboración del Project Charter
+
+En este documento delimitaremos nuestro alcance, definiremos los objetivos, estableceremos los entregables, definiremos las posiciones (Stakeholder, Clientes) y asignaremos responsabilidades de los integrantes en el proyecto.
+
+|Ver.|Titulo|Link|
+|---|:---:|:---:|
+|1.0|Project Charter|[Enlace de Descarga](https://www.dropbox.com/s/0vsngrxjv4emc2d/PRIMER%20AVANCE%20DEL%20PROYECTO.pdf?dl=0)|
+
+### 2.2 Elaboración del Cronograma de Actividades
+
+Con el fin de proporcionar una base para supervisar y controlar el desarrollo de todas y cada una de las actividades que componen nuestro proyecto, facilitar la evaluación de tal manera que en cada retraso no pueda afectar a otras actividades y los resultados finales, asímismo sirva como base para el seguimiento de progreso de nuestro proyecto, presentamos el siguiente cronograma de actividades:  
+
+|Titulo|Link|
+|:---:|:---:|
+|Cronograma de Actividades|[Enlace de Descarga](https://www.dropbox.com/s/l4faifcx3y91mx8/CRONOGRAMA%20DE%20ACTIVIDADES.mpp?dl=0)|
